@@ -6,7 +6,7 @@
 
 ---
 
-Kayon Studio is where my side projects live. I design, build, ship and support each app myself: product design, engineering, the website, store listings and launch.
+Kayon Studio is where my side projects live. I design, ship and support each app myself: product design, the website, store listings and launch. The code is written with AI coding tools under my direction, and I test and release every build.
 
 | App | Platform | Status |
 |---|---|---|
